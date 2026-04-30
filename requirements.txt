@@ -1,0 +1,6 @@
+numpy 
+pandas 
+statistics # for mode import this
+scipy # for mode lets do it by scipy
+matplotlib
+seaborn
